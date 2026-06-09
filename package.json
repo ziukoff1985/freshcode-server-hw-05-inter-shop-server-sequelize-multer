@@ -1,5 +1,5 @@
 {
-    "name": "freshcode-server-hw-04-inter-shop-with-sequelize-and-server",
+    "name": "freshcode-server-hw-05-inter-shop-server-sequelize-multer",
     "version": "1.0.0",
     "description": "",
     "main": "index.js",
@@ -16,15 +16,15 @@
     },
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/ziukoff1985/freshcode-server-hw-04-inter-shop-with-sequelize-and-server.git"
+        "url": "git+https://github.com/ziukoff1985/freshcode-server-hw-05-inter-shop-server-sequelize-multer.git"
     },
     "keywords": [],
     "author": "",
     "license": "ISC",
     "bugs": {
-        "url": "https://github.com/ziukoff1985/freshcode-server-hw-04-inter-shop-with-sequelize-and-server/issues"
+        "url": "https://github.com/ziukoff1985/freshcode-server-hw-05-inter-shop-server-sequelize-multer/issues"
     },
-    "homepage": "https://github.com/ziukoff1985/freshcode-server-hw-04-inter-shop-with-sequelize-and-server#readme",
+    "homepage": "https://github.com/ziukoff1985/freshcode-server-hw-05-inter-shop-server-sequelize-multer#readme",
     "dependencies": {
         "bcrypt": "^6.0.0",
         "dotenv": "^17.4.2",
